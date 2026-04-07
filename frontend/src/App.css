@@ -1,0 +1,53 @@
+const gridStyle = {
+  display: "grid",
+  gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+  gap: "16px",
+  marginBottom: "20px"
+};
+
+const bottomRow = {
+  display: "flex",
+  alignItems: "center",
+  justifyContent: "space-between",
+  flexWrap: "wrap",
+  gap: "10px"
+};
+
+const deliverBtn = {
+  display: "flex",
+  alignItems: "center",
+  gap: "8px",
+  background: "none",
+  border: "none",
+  cursor: "pointer",
+  color: "#1565c0",
+  fontWeight: 600,
+  textDecoration: "underline"
+};
+
+const searchBtn = {
+  background: "#1565c0",
+  color: "white",
+  border: "none",
+  padding: "12px 30px",
+  fontWeight: 700,
+  borderRadius: "3px",
+  cursor: "pointer"
+};
+
+const alertStyle = {
+  background: "#f8d7da",
+  padding: "12px",
+  marginBottom: "16px",
+  borderRadius: "4px",
+  color: "#842029"
+};
+
+const clockIcon = {
+  position: "absolute",
+  right: "12px",
+  top: "50%",
+  transform: "translateY(-50%)",
+  pointerEvents: "none",
+  fontSize: "14px"
+};

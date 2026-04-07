@@ -1,0 +1,16 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "thrifty car rental",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node src/server.js"
+  },
+  "author": "nancy",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1"
+  }
+}
