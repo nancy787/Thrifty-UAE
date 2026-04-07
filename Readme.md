@@ -152,4 +152,6 @@ npm run dev
 ## 👩‍💻 Author
 
 **Nancy Kumari**
+<img width="3420" height="1894" alt="image" src="https://github.com/user-attachments/assets/e081ead9-f11d-4348-ba19-42074717d936" />
+
 
